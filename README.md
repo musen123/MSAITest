@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.svg" alt="MSAITest" width="80" />
+  <img src="https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/logo.svg" alt="MSAITest" width="80" />
 
   <h1>MSAITest · AI 智能测试平台</h1>
 
@@ -11,7 +11,9 @@
     <a href="#获取完全能力版本">获取完全能力版本</a> ·
     <a href="#正式版亮点">产品亮点</a> ·
     <a href="#开源版与正式版">版本对比</a> ·
-    <a href="#全部菜单截图">全部菜单截图</a>
+    <a href="#全部菜单截图">全部菜单截图</a> ·
+    <a href="#课程介绍">课程介绍</a> ·
+    <a href="https://www.mstest.vip/course-outline-v2.html">课程大纲</a>
   </p>
 </div>
 
@@ -22,9 +24,32 @@
 >
 > **获取完全能力版本咨询微信：`python771` / `TestDream888`**
 >
-> <img src="assets/wechat-qr.jpg" alt="获取完全能力版本的微信咨询二维码" width="220" />
+> <img src="https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/wechat-qr.jpg" alt="获取完全能力版本的微信咨询二维码" width="220" />
 
-![MSAITest 正式版项目概览：完整菜单、测试资产、执行趋势与最近执行](assets/screenshots/commercial-overview.jpg)
+## 课程介绍
+
+### AI 测试落地应用实战（全栈测试开发）课程
+
+面向希望将 AI 用于实际测试工作、进阶自动化与全栈测试开发的测试工程师。课程以 **DeepSeek Harness（DSH）六大测试插件的设计与开发** 为主线，围绕商城业务和智能售后助手两个案例，完成需求分析、架构设计、数据建模、页面开发、AI 会话工具与 Skills 集成、执行器封装、报告实现和企业项目验证。
+
+主课程共 **24 次课、48 小时**，前 18 次课开发测试管理、数据库测试、接口自动化、Web 自动化、App 自动化和性能测试六大插件，后 6 次课学习大模型、RAG 与 Agent 应用的质量评测。开发过程结合 Codex、Claude Code 和 Trae 辅助编写源码、测试与构建，最终交付可安装、可扩展的 DSH 插件工程。
+
+| 课程部分 | 学习内容与成果 |
+| --- | --- |
+| 插件开发与业务实战 · 18 次课 / 36 小时 | 完成需求与测试点、用例与覆盖审计、数据库与 SQL 夹具、接口依赖与业务流、Web 探索与录制回放、Android 设备与批量回归、Locust／JMeter 压测及监控报告，联调并打包交付六大插件 |
+| AI 应用测试与质量保障 · 6 次课 / 12 小时 | 围绕智能售后助手设计评测数据集，验证回答质量、RAG 检索与引用、Agent 工具调用与业务状态，完成安全、稳定性和成本测试，形成上线质量评估包 |
+| AI Agent 定制化开发进阶 · 5 个模块 / 57 讲 | 学习大模型与 Agent 基础、MCP、Skills、LangGraph、RAG 用例生成、接口与 Web 执行引擎、AI 测试平台开发与部署，参考时长 114 小时，按目标选学 |
+| 赠送基础、框架与平台项目课程 | Python 零基础、Requests＋Pytest＋Allure、Playwright、FastAPI、Vue，以及接口自动化和 Web 自动化测试平台完整项目，支持基础补齐与开发练习 |
+
+课程配套插件源码、工程模板、教学环境与示例数据。学员通过商城业务完成插件联调与回归，通过智能售后助手完成 AI 应用评测，将开发成果用于企业项目，并继续扩展自己的测试工具与平台。
+
+**[查看完整课程大纲与实景图集](https://www.mstest.vip/course-outline-v2.html)**
+
+**课程咨询微信：`python771` / `TestDream888`**，添加时可备注「AI 测试课程」。[查看微信二维码](assets/wechat-qr.jpg)
+
+## 正式版项目概览
+
+![MSAITest 正式版项目概览：完整菜单、测试资产、执行趋势与最近执行](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-overview.jpg)
 
 ## 为什么选择 MSAITest
 
@@ -44,19 +69,19 @@
 
 支持接口文档导入与 AI 解析、接口资产管理、公共前置夹具、核心业务流、测试用例、套件与任务。通过可视化画布组织请求与 SQL 节点，管理参数依赖，将注册、登录、下单、支付等步骤串成业务场景。
 
-![正式版接口自动化：用户下单支付流程的可视化编排](assets/screenshots/commercial-api-workflow.jpg)
+![正式版接口自动化：用户下单支付流程的可视化编排](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-workflow.jpg)
 
 ### Web 自动化：让功能用例进入浏览器执行
 
 支持 AI 生成自动化脚本、脚本执行与自愈入口，以及页面、元素、用例、套件、任务和报表管理。把分散的脚本整理为可维护的测试资产，再按业务组织回归。
 
-![正式版 Web 自动化：用例、脚本生成与执行管理](assets/screenshots/commercial-web-automation.jpg)
+![正式版 Web 自动化：用例、脚本生成与执行管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-web-automation.jpg)
 
 ### 性能测试：统一配置协议、负载与验收标准
 
 提供 HTTP、WebSocket、MQTT、TCP、gRPC 协议配置入口，支持压测环境、数据集、场景、计划与执行报告。通过负载模型、SLA 阈值和数据驱动配置表达测试目标。
 
-![正式版性能测试：协议选择、负载模型、SLA 与数据驱动配置](assets/screenshots/commercial-performance-editor.jpg)
+![正式版性能测试：协议选择、负载模型、SLA 与数据驱动配置](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-performance-editor.jpg)
 
 *此图为新建场景配置页；协议与参数的实际执行需要配置对应环境和压测资源。*
 
@@ -103,14 +128,14 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 截图中的统计、任务状态与示例数据仅展示拍摄时的演示环境；空列表和未连接设备的页面保留真实状态。演示环境的数据、账号与配置不随本仓库分发。正式版体验统一访问 **[www.mstest.vip](https://www.mstest.vip)**。
 
-按模块展开查看，点击图片可查看大图。
+按模块展开查看，点击图片可查看大图，也可以直接浏览[全部截图原文件](assets/screenshots)。
 
-<details>
+<details open>
 <summary><strong>项目概览</strong> · 1 张界面截图</summary>
 
 #### 项目概览
 
-![项目概览 · 项目概览](assets/screenshots/commercial-overview.jpg)
+![项目概览 · 项目概览](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-overview.jpg)
 
 </details>
 
@@ -119,19 +144,19 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 测试资产
 
-![数据报表 · 测试资产](assets/screenshots/commercial-reports.jpg)
+![数据报表 · 测试资产](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-reports.jpg)
 
 #### 执行汇总
 
-![数据报表 · 执行汇总](assets/screenshots/commercial-report-execution.jpg)
+![数据报表 · 执行汇总](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-report-execution.jpg)
 
 #### 缺陷质量
 
-![数据报表 · 缺陷质量](assets/screenshots/commercial-report-quality.jpg)
+![数据报表 · 缺陷质量](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-report-quality.jpg)
 
 #### AI 提效
 
-![数据报表 · AI 提效](assets/screenshots/commercial-report-ai.jpg)
+![数据报表 · AI 提效](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-report-ai.jpg)
 
 </details>
 
@@ -140,11 +165,11 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### AI 智能助手
 
-![AI Agent 中心 · AI 智能助手](assets/screenshots/commercial-ai-assistant.jpg)
+![AI Agent 中心 · AI 智能助手](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-ai-assistant.jpg)
 
 #### Agent 经验
 
-![AI Agent 中心 · Agent 经验](assets/screenshots/commercial-agent-experience.jpg)
+![AI Agent 中心 · Agent 经验](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-agent-experience.jpg)
 
 </details>
 
@@ -153,19 +178,19 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### Worker 节点监控
 
-![任务监控中心 · Worker 节点监控](assets/screenshots/commercial-worker-monitor.jpg)
+![任务监控中心 · Worker 节点监控](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-worker-monitor.jpg)
 
 #### Agent 任务监控
 
-![任务监控中心 · Agent 任务监控](assets/screenshots/commercial-task-monitor.jpg)
+![任务监控中心 · Agent 任务监控](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-task-monitor.jpg)
 
 #### 用例执行监控
 
-![任务监控中心 · 用例执行监控](assets/screenshots/commercial-execution-monitor.jpg)
+![任务监控中心 · 用例执行监控](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-execution-monitor.jpg)
 
 #### 定时任务
 
-![任务监控中心 · 定时任务](assets/screenshots/commercial-schedules.jpg)
+![任务监控中心 · 定时任务](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-schedules.jpg)
 
 </details>
 
@@ -174,27 +199,27 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 成员管理
 
-![项目配置 · 成员管理](assets/screenshots/commercial-members.jpg)
+![项目配置 · 成员管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-members.jpg)
 
 #### 模块管理
 
-![项目配置 · 模块管理](assets/screenshots/commercial-project-config.jpg)
+![项目配置 · 模块管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-project-config.jpg)
 
 #### 环境管理
 
-![项目配置 · 环境管理](assets/screenshots/commercial-environments.jpg)
+![项目配置 · 环境管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-environments.jpg)
 
 #### 数据库连接
 
-![项目配置 · 数据库连接](assets/screenshots/commercial-db-connections.jpg)
+![项目配置 · 数据库连接](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-db-connections.jpg)
 
 #### 全局函数
 
-![项目配置 · 全局函数](assets/screenshots/commercial-global-functions.jpg)
+![项目配置 · 全局函数](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-global-functions.jpg)
 
 #### 全局 SQL
 
-![项目配置 · 全局 SQL](assets/screenshots/commercial-global-sql.jpg)
+![项目配置 · 全局 SQL](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-global-sql.jpg)
 
 </details>
 
@@ -203,19 +228,19 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 项目文档
 
-![项目知识库 · 项目文档](assets/screenshots/commercial-documents.jpg)
+![项目知识库 · 项目文档](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-documents.jpg)
 
 #### 知识内容
 
-![项目知识库 · 知识内容](assets/screenshots/commercial-knowledge-content.jpg)
+![项目知识库 · 知识内容](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-knowledge-content.jpg)
 
 #### 知识检索
 
-![项目知识库 · 知识检索](assets/screenshots/commercial-knowledge-search.jpg)
+![项目知识库 · 知识检索](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-knowledge-search.jpg)
 
 #### 知识图谱
 
-![项目知识库 · 知识图谱](assets/screenshots/knowledge-graph.jpg)
+![项目知识库 · 知识图谱](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/knowledge-graph.jpg)
 
 </details>
 
@@ -224,15 +249,15 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 压测数据集
 
-![AI 造数中心 · 压测数据集](assets/screenshots/commercial-load-data.jpg)
+![AI 造数中心 · 压测数据集](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-load-data.jpg)
 
 #### 文件数据集
 
-![AI 造数中心 · 文件数据集](assets/screenshots/commercial-file-data.jpg)
+![AI 造数中心 · 文件数据集](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-file-data.jpg)
 
 #### 测试数据集
 
-![AI 造数中心 · 测试数据集](assets/screenshots/commercial-test-data.jpg)
+![AI 造数中心 · 测试数据集](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-test-data.jpg)
 
 </details>
 
@@ -241,15 +266,15 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 需求管理
 
-![功能测试 · 需求管理](assets/screenshots/requirements.jpg)
+![功能测试 · 需求管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/requirements.jpg)
 
 #### 用例管理
 
-![功能测试 · 用例管理](assets/screenshots/functional-cases.jpg)
+![功能测试 · 用例管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/functional-cases.jpg)
 
 #### 用例详情与步骤（补充）
 
-![功能测试 · 用例详情与步骤（补充）](assets/screenshots/functional-case-detail.jpg)
+![功能测试 · 用例详情与步骤（补充）](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/functional-case-detail.jpg)
 
 </details>
 
@@ -258,27 +283,27 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 自动化用例
 
-![Web 自动化 · 自动化用例](assets/screenshots/commercial-web-automation.jpg)
+![Web 自动化 · 自动化用例](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-web-automation.jpg)
 
 #### 页面管理
 
-![Web 自动化 · 页面管理](assets/screenshots/commercial-web-pages.jpg)
+![Web 自动化 · 页面管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-web-pages.jpg)
 
 #### 元素管理
 
-![Web 自动化 · 元素管理](assets/screenshots/commercial-web-elements.jpg)
+![Web 自动化 · 元素管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-web-elements.jpg)
 
 #### 测试套件
 
-![Web 自动化 · 测试套件](assets/screenshots/commercial-web-suites.jpg)
+![Web 自动化 · 测试套件](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-web-suites.jpg)
 
 #### 测试任务
 
-![Web 自动化 · 测试任务](assets/screenshots/commercial-web-tasks.jpg)
+![Web 自动化 · 测试任务](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-web-tasks.jpg)
 
 #### 测试报表
 
-![Web 自动化 · 测试报表](assets/screenshots/commercial-web-reports.jpg)
+![Web 自动化 · 测试报表](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-web-reports.jpg)
 
 </details>
 
@@ -287,39 +312,39 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 接口导入
 
-![接口自动化 · 接口导入](assets/screenshots/commercial-api-import.jpg)
+![接口自动化 · 接口导入](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-import.jpg)
 
 #### 接口管理
 
-![接口自动化 · 接口管理](assets/screenshots/commercial-api-management.jpg)
+![接口自动化 · 接口管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-management.jpg)
 
 #### 公共夹具
 
-![接口自动化 · 公共夹具](assets/screenshots/commercial-api-fixtures.jpg)
+![接口自动化 · 公共夹具](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-fixtures.jpg)
 
 #### 核心业务流
 
-![接口自动化 · 核心业务流](assets/screenshots/commercial-api-flows.jpg)
+![接口自动化 · 核心业务流](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-flows.jpg)
 
 #### 业务流可视化编排（补充）
 
-![接口自动化 · 业务流可视化编排（补充）](assets/screenshots/commercial-api-workflow.jpg)
+![接口自动化 · 业务流可视化编排（补充）](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-workflow.jpg)
 
 #### 测试用例
 
-![接口自动化 · 测试用例](assets/screenshots/commercial-api-cases.jpg)
+![接口自动化 · 测试用例](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-cases.jpg)
 
 #### 测试套件
 
-![接口自动化 · 测试套件](assets/screenshots/commercial-api-suites.jpg)
+![接口自动化 · 测试套件](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-suites.jpg)
 
 #### 测试任务
 
-![接口自动化 · 测试任务](assets/screenshots/commercial-api-tasks.jpg)
+![接口自动化 · 测试任务](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-tasks.jpg)
 
 #### 测试报表
 
-![接口自动化 · 测试报表](assets/screenshots/commercial-api-reports.jpg)
+![接口自动化 · 测试报表](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-api-reports.jpg)
 
 </details>
 
@@ -328,27 +353,27 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 压测环境
 
-![性能测试 · 压测环境](assets/screenshots/commercial-load-environments.jpg)
+![性能测试 · 压测环境](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-load-environments.jpg)
 
 #### 压测数据集
 
-![性能测试 · 压测数据集](assets/screenshots/commercial-load-data.jpg)
+![性能测试 · 压测数据集](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-load-data.jpg)
 
 #### 压测场景
 
-![性能测试 · 压测场景](assets/screenshots/commercial-performance.jpg)
+![性能测试 · 压测场景](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-performance.jpg)
 
 #### 压测场景配置（补充）
 
-![性能测试 · 压测场景配置（补充）](assets/screenshots/commercial-performance-editor.jpg)
+![性能测试 · 压测场景配置（补充）](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-performance-editor.jpg)
 
 #### 压测计划
 
-![性能测试 · 压测计划](assets/screenshots/commercial-load-plans.jpg)
+![性能测试 · 压测计划](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-load-plans.jpg)
 
 #### 执行报告
 
-![性能测试 · 执行报告](assets/screenshots/commercial-load-reports.jpg)
+![性能测试 · 执行报告](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-load-reports.jpg)
 
 </details>
 
@@ -357,23 +382,23 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 设备管理
 
-![App 自动化 · 设备管理](assets/screenshots/commercial-app-devices.jpg)
+![App 自动化 · 设备管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-app-devices.jpg)
 
 #### 智能操作台
 
-![App 自动化 · 智能操作台](assets/screenshots/app-console.jpg)
+![App 自动化 · 智能操作台](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/app-console.jpg)
 
 #### 测试用例
 
-![App 自动化 · 测试用例](assets/screenshots/commercial-app-cases.jpg)
+![App 自动化 · 测试用例](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-app-cases.jpg)
 
 #### 测试套件
 
-![App 自动化 · 测试套件](assets/screenshots/commercial-app-suites.jpg)
+![App 自动化 · 测试套件](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-app-suites.jpg)
 
 #### 执行记录
 
-![App 自动化 · 执行记录](assets/screenshots/commercial-app-reports.jpg)
+![App 自动化 · 执行记录](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-app-reports.jpg)
 
 </details>
 
@@ -382,23 +407,23 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### JSON 格式化
 
-![常用工具 · JSON 格式化](assets/screenshots/commercial-tools.jpg)
+![常用工具 · JSON 格式化](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-tools.jpg)
 
 #### 文本 Diff
 
-![常用工具 · 文本 Diff](assets/screenshots/commercial-tools-diff.jpg)
+![常用工具 · 文本 Diff](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-tools-diff.jpg)
 
 #### 编解码工具
 
-![常用工具 · 编解码工具](assets/screenshots/commercial-tools-codec.jpg)
+![常用工具 · 编解码工具](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-tools-codec.jpg)
 
 #### 时间戳转换
 
-![常用工具 · 时间戳转换](assets/screenshots/commercial-tools-timestamp.jpg)
+![常用工具 · 时间戳转换](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-tools-timestamp.jpg)
 
 #### Hash 计算
 
-![常用工具 · Hash 计算](assets/screenshots/commercial-tools-hash.jpg)
+![常用工具 · Hash 计算](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-tools-hash.jpg)
 
 </details>
 
@@ -407,7 +432,7 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 #### 缺陷管理
 
-![缺陷管理 · 缺陷管理](assets/screenshots/commercial-bugs.jpg)
+![缺陷管理 · 缺陷管理](https://cdn.jsdelivr.net/gh/musen123/MSAITest@285ad985fbc68fca063f435f9ada182c75ab9f41/assets/screenshots/commercial-bugs.jpg)
 
 </details>
 
