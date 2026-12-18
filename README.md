@@ -7,12 +7,13 @@
   <p>功能测试 · 接口自动化 · Web 自动化 · App 自动化 · 性能测试</p>
 
   <p>
-    <a href="https://www.mstest.vip"><strong>体验正式版（完全能力版）</strong></a> ·
+    <a href="https://ai.mstest.vip"><strong>体验正式版（完全能力版）</strong></a> ·
     <a href="#获取完全能力版本">获取完全能力版本</a> ·
     <a href="#正式版亮点">产品亮点</a> ·
     <a href="#开源版与正式版">版本对比</a> ·
     <a href="#全部菜单截图">全部菜单截图</a> ·
     <a href="#课程介绍">课程介绍</a> ·
+    <a href="https://app.mstest.vip/">课程首页</a> ·
     <a href="https://www.mstest.vip/course-outline-v2.html">课程大纲</a>
   </p>
 </div>
@@ -20,7 +21,7 @@
 
 > 本仓库提供开源版源码，具体功能范围见[版本对比](#开源版与正式版)。
 
-> **[立即体验正式版（完全能力版） →](https://www.mstest.vip)**
+> **[立即体验正式版（完全能力版） →](https://ai.mstest.vip)**
 >
 > **获取完全能力版本咨询微信：`python771` / `TestDream888`**
 >
@@ -29,6 +30,8 @@
 ## 课程介绍
 
 ### AI 测试落地应用实战（全栈测试开发）课程
+
+**[课程首页](https://app.mstest.vip/) · [完整课程大纲](https://www.mstest.vip/course-outline-v2.html)**
 
 面向希望将 AI 用于实际测试工作、进阶自动化与全栈测试开发的测试工程师。课程以 **DeepSeek Harness（DSH）六大测试插件的设计与开发** 为主线，围绕商城业务和智能售后助手两个案例，完成需求分析、架构设计、数据建模、页面开发、AI 会话工具与 Skills 集成、执行器封装、报告实现和企业项目验证。
 
@@ -100,7 +103,7 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 **MSAITest 是面向测试团队的 AI 一体化测试平台。** 将需求理解、用例设计、自动化执行、性能压测、缺陷跟踪和质量分析汇聚到同一个项目工作空间，让测试资产持续积累，让日常回归更容易组织与追踪。
 
-**想体验完整产品？访问 [正式版体验站](https://www.mstest.vip)，也可以添加微信 `python771` 或 `TestDream888` 咨询如何获取完全能力版本。**
+**想体验完整产品？访问 [正式版体验站](https://ai.mstest.vip)，也可以添加微信 `python771` 或 `TestDream888` 咨询如何获取完全能力版本。**
 
 ## 开源版与正式版
 
@@ -126,7 +129,7 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 以下 **58 张真实截图**于 **2026 年 10 月 28 日**从 [ai.mstest.vip 演示环境](https://ai.mstest.vip)截取，覆盖全部 14 组导航及其子菜单页面。所有截图保留完整侧栏；压测数据集在两个菜单中共用同一页面。
 
-截图中的统计、任务状态与示例数据仅展示拍摄时的演示环境；空列表和未连接设备的页面保留真实状态。演示环境的数据、账号与配置不随本仓库分发。正式版体验统一访问 **[www.mstest.vip](https://www.mstest.vip)**。
+截图中的统计、任务状态与示例数据仅展示拍摄时的演示环境；空列表和未连接设备的页面保留真实状态。演示环境的数据、账号与配置不随本仓库分发。正式版体验统一访问 **[ai.mstest.vip](https://ai.mstest.vip)**。
 
 按模块展开查看，点击图片可查看大图，也可以直接浏览[全部截图原文件](assets/screenshots)。
 
@@ -438,7 +441,8 @@ AI 生成、自愈和分析效果受模型能力、业务上下文与环境配�
 
 ## 获取完全能力版本
 
-**完整能力体验：[www.mstest.vip](https://www.mstest.vip)**  
+**完整能力体验：[ai.mstest.vip](https://ai.mstest.vip)**
+
 **获取完全能力版本咨询微信：`python771` / `TestDream888`** · [查看微信二维码](assets/wechat-qr.jpg)
 
 欢迎带着你的测试场景来交流，例如接口业务流回归、Web 自动化、App 测试或性能压测。添加微信时可备注「MSAITest 正式版」，并说明团队规模、希望使用的模块和部署需求，便于沟通适合的产品方案。
@@ -657,5 +661,5 @@ npm test
 
 <p align="center">
   <strong>MSAITest · 让 AI 参与测试全流程</strong><br />
-  <a href="https://www.mstest.vip">体验正式版</a> · 微信 python771 / TestDream888
+  <a href="https://ai.mstest.vip">体验正式版</a> · 微信 python771 / TestDream888
 </p>
