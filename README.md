@@ -14,7 +14,7 @@
     <a href="#全部菜单截图">全部菜单截图</a> ·
     <a href="#课程介绍">课程介绍</a> ·
     <a href="https://app.mstest.vip/">课程首页</a> ·
-    <a href="https://www.mstest.vip/course-outline-v2.html">课程大纲</a>
+    <a href="https://app.mstest.vip/outline">课程大纲</a>
   </p>
 </div>
 
@@ -31,7 +31,7 @@
 
 ### AI 测试落地应用实战（全栈测试开发）课程
 
-**[课程首页](https://app.mstest.vip/) · [完整课程大纲](https://www.mstest.vip/course-outline-v2.html)**
+**[课程首页](https://app.mstest.vip/) · [完整课程大纲](https://app.mstest.vip/outline)**
 
 面向希望将 AI 用于实际测试工作、进阶自动化与全栈测试开发的测试工程师。课程以 **DeepSeek Harness（DSH）六大测试插件的设计与开发** 为主线，围绕商城业务和智能售后助手两个案例，完成需求分析、架构设计、数据建模、页面开发、AI 会话工具与 Skills 集成、执行器封装、报告实现和企业项目验证。
 
@@ -46,7 +46,7 @@
 
 课程配套插件源码、工程模板、教学环境与示例数据。学员通过商城业务完成插件联调与回归，通过智能售后助手完成 AI 应用评测，将开发成果用于企业项目，并继续扩展自己的测试工具与平台。
 
-**[查看完整课程大纲与实景图集](https://www.mstest.vip/course-outline-v2.html)**
+**[查看完整课程大纲与实景图集](https://app.mstest.vip/outline)**
 
 **课程咨询微信：`python771` / `TestDream888`**，添加时可备注「AI 测试课程」。[查看微信二维码](assets/wechat-qr.jpg)
 
